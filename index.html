@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روتين العناية الفاخرة | The Luxury Ritual</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap');
+        /* التنسيقات الأساسية */
+        
+        body {
+            /* استخدام خط Tajawal للنص العربي الرئيسي: خط حديث وناعم */
+            font-family: 'Tajawal', sans-serif;
+            background-color: #fafafa;
+            color: #444;
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+        /* تنسيق الرأس (Semantic: <header>) */
+        
+        header {
+            background-color: #f7f3f0;
+            color: #333;
+            padding: 60px 0 40px;
+            text-align: center;
+            border-bottom: 2px solid #e0d9d3;
+        }
+        
+        header h1 {
+            /* استخدام خط Playfair Display للعناوين الكبيرة: خط كلاسيكي راقٍ */
+            margin: 0;
+            font-size: 3.5em;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 3px;
+            font-weight: 400;
+        }
+        
+        header p {
+            margin-top: 10px;
+            font-style: italic;
+            color: #777;
+            font-size: 1.1em;
+            font-family: 'Tajawal', sans-serif;
+        }
+        /* تنسيق التنقل (Semantic: <nav>) */
+        
+        nav {
+            background-color: white;
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav a {
+            color: #777;
+            text-decoration: none;
+            padding: 10px 25px;
+            margin: 0 15px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s;
+            font-weight: 400;
+            font-size: 1.05em;
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        nav a:hover {
+            color: #c09f87;
+            border-bottom: 2px solid #c09f87;
+        }
+        /* حاوية المحتوى (Semantic: <main>) */
+        
+        main {
+            width: 80%;
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 0;
+        }
+        /* تنسيق الأقسام (Semantic: <section>) */
+        
+        section {
+            padding: 40px 0;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        h2 {
+            /* Playfair Display للعناوين الفرعية الرئيسية */
+            color: #c09f87;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        h2::after {
+            content: '✦';
+            display: block;
+            font-size: 1.2em;
+            color: #e0d9d3;
+            margin-top: 10px;
+        }
+        
+        h3 {
+            color: #666;
+            margin-top: 30px;
+            font-weight: 500;
+            /* خط Tajawal متوسط السمك */
+            border-right: 3px solid #f7f3f0;
+            padding-right: 15px;
+            font-family: 'Tajawal', sans-serif;
+        }
+        /* تنسيق القوائم (UL & OL) */
+        
+        ul,
+        ol {
+            padding-right: 30px;
+            margin-bottom: 30px;
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        ul li {
+            list-style-type: none;
+            position: relative;
+            margin-bottom: 15px;
+        }
+        
+        ul li::before {
+            content: '•';
+            color: #c09f87;
+            font-size: 1.2em;
+            position: absolute;
+            right: -20px;
+            top: 0;
+        }
+        
+        ol li {
+            font-weight: 400;
+            color: #555;
+            margin-bottom: 15px;
+            border-right: 3px solid #f7f3f0;
+            padding-right: 10px;
+        }
+        /* تنسيق الجدول (Semantic: <table>) */
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 40px 0;
+            border: 1px solid #eee;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+            font-family: 'Tajawal', sans-serif;
+        }
+        
+        table caption {
+            font-family: 'Playfair Display', serif;
+            /* خط راقٍ لعنوان الجدول */
+            font-size: 1.3em;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        
+        table thead tr {
+            background-color: #d8c2bb;
+            color: white;
+            font-weight: 500;
+        }
+        
+        table th,
+        table td {
+            padding: 15px 20px;
+            border: 1px solid #f0f0f0;
+            text-align: right;
+        }
+        
+        table tbody tr:hover {
+            background-color: #fcfcfc;
+            box-shadow: inset 3px 0 0 0 #c09f87;
+            cursor: default;
+        }
+        /* تنسيق التذييل (Semantic: <footer>) */
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            background-color: #f7f3f0;
+            color: #777;
+            margin-top: 60px;
+            font-size: 0.9em;
+            border-top: 1px solid #e0d9d3;
+            font-family: 'Tajawal', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>The Luxury Ritual</h1>
+        <p>فلسفة الجمال التي تبدأ بالاستحقاق والعناية العميقة.</p>
+    </header>
+
+    <nav>
+        <a href="#skin">الطقوس الذهبية للبشرة</a>
+        <a href="#hair">جمال الشعر الفاخر</a>
+        <a href="#routine">جدول الإلهام</a>
+        <a href="#products">مختارات الخبراء</a>
+    </nav>
+
+    <main>
+
+        <section id="skin">
+            <h2>السكينة والإشراقة الدائمة</h2>
+
+            <p>تبدأ كل خطوة بعمق وتأمل. روتين **"That Girl"** المسائي ليس مجرد غسيل، بل لحظة تقدير للذات.</p>
+
+            <h3>خطوات العناية المسائية (OL)</h3>
+            <ol>
+                <li>**التنظيف المزدوج:** البدء ببلسم فاخر لإذابة المكياج والملوثات.</li>
+                <li>**سيروم التجديد:** تطبيق سيروم الريتينول أو الببتيدات لتحفيز الكولاجين.</li>
+                <li>**التدليك:** استخدام أداة كوارتز وردي (Gua Sha) لشد الوجه وتصريف السوائل.</li>
+                <li>**الترطيب العميق:** ختم الروتين بكريم ليلي مغذٍ وغني.</li>
+            </ol>
+        </section>
+
+        <section id="hair">
+            <h2>خصلات كالحرير وتاج من اللمعان</h2>
+
+            <p>العناية بالشعر عملية طويلة الأمد، تتطلب استثماراً في المكونات الفعّالة والتقنيات اللطيفة.</p>
+
+            <h3>إرشادات العناية المتقدمة (UL)</h3>
+            <ul>
+                <li>تطبيق زيت "إكليل الجبل" لتقوية البصيلات والتحفيز على النمو.</li>
+                <li>تقليل الغسيل إلى مرتين أسبوعياً كحد أقصى للحفاظ على توازن الزيوت الطبيعية.</li>
+                <li>استخدام منشفة قطنية ناعمة (Microfiber) بدلاً من الفوطة العادية لتجفيف لطيف.</li>
+                <li>شرب كمية وافرة من الماء ودعم الشعر بالمكملات الغذائية.</li>
+            </ul>
+        </section>
+
+        <section id="routine">
+            <h2>جدول الالتزام والتوازن</h2>
+
+            <table>
+                <caption>جدول الأنشطة الأسبوعية لتحقيق التوازن بين الجمال والصحة</caption>
+                <thead>
+                    <tr>
+                        <th>النشاط</th>
+                        <th>التكرار</th>
+                        <th>الأهمية</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>قناع الطين المنقي (Face Mask)</td>
+                        <td>1 في الأسبوع</td>
+                        <td>تنظيف عميق للمسام.</td>
+                    </tr>
+                    <tr>
+                        <td>حمام ملح إنجليزي (Epsom Salt Bath)</td>
+                        <td>2 في الشهر</td>
+                        <td>استرخاء العضلات وتخفيف التوتر.</td>
+                    </tr>
+                    <tr>
+                        <td>قراءة كتاب وتدوين اليوميات</td>
+                        <td>يوميًا</td>
+                        <td>العناية بالجانب العقلي والروحي.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>هذه الصفحة هي إلهام شخصي. استشيري خبيرك الخاص دائماً.</p>
+        <p>تصميم أنيق لـ "That Girl" &copy; 2024</p>
+    </footer>
+
+</body>
+
+</html>
